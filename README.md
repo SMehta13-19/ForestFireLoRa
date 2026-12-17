@@ -88,3 +88,10 @@ This project is an academic prototype. Virtual sensor readings, analytical LoRa 
 ## Application Status
 
 Academic Final-Year Engineering Project.
+
+## Live Application
+
+[Launch Forest Fire Detection System](https://forestfirelora-rwnkalrgkt9djv5anbh6xz.streamlit.app)
+
+The application is deployed on Streamlit Community Cloud.
+No local installation is required to access the online dashboard.
