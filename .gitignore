@@ -1,0 +1,33 @@
+venv/
+.venv/
+env/
+
+__pycache__/
+*.pyc
+*.pyo
+
+.env
+.env.*
+.streamlit/secrets.toml
+secrets.toml
+
+.vscode/
+.idea/
+
+*.log
+*.tmp
+*.bak
+
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Old dashboard exports
+Forest Fire Digital Twin_files/
+Forest Fire Digital Twin.html
+
+# Backup archives
+*.zip
+
+# Generated sensor history
+forest_sensor_history.csv
